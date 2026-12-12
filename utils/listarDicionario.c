@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "dicionario.h"
+#include <stdbool.h>
 #include <string.h>
 #include <ctype.h>
 
