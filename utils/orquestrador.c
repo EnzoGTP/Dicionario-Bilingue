@@ -83,6 +83,7 @@ void orquestrador(Dicionario pt_ing,Dicionario ing_pt){
                      ing_pt.palavras = removerPalavra(ing_pt.palavras,opcaoPrincipal);
                      break;
                     case 4:
+                     getchar();
                      printf(" Em desenvolvimento...\n\n");
                      break;
                     case 5:

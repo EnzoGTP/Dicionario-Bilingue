@@ -93,9 +93,9 @@ No *lerDadosPalavra(No *lista, int opcaoPrincipal){
         printf("       PALAVRA ADICIONADA COM SUCESSO!\n");
         printf("============================================\n");
 
-        printf("\n Palavra em português : %s",nova_palavra->palavra.termoPortugues);
+        printf("\n Palavra em português : %s\n",nova_palavra->palavra.termoPortugues);
 
-        printf(" Tradução em inglês   : %s",nova_palavra->palavra.termoIngles);
+        printf(" Tradução em inglês   : %s\n",nova_palavra->palavra.termoIngles);
 
         printf(" Quantidade de significados: %d\n",nova_palavra->palavra.qntdSignificados);
 
